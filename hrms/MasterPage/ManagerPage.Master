@@ -1,0 +1,99 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="ManagerPage.master.cs" Inherits="hrms.MasterPage.ManagerPage" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title>Manager</title>
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+
+<body>
+    <form id="form1" runat="server">
+
+        <!-- Manager Sidebar -->
+        <div>
+
+            <asp:LinkButton ID="ProjectsLink"
+                runat="server"
+                OnClick="ProjectsLink_Click">
+                Projects
+            </asp:LinkButton>
+
+            <div>
+                <asp:HyperLink ID="ProjectLink"
+                    runat="server"
+                    NavigateUrl="~/Project/Project.aspx"
+                    Visible="false">
+                    Project
+                </asp:HyperLink>
+
+                <asp:HyperLink ID="TaskLink"
+                    runat="server"
+                    NavigateUrl="~/Project/Task.aspx"
+                    Visible="false">
+                    Task
+                </asp:HyperLink>
+
+                <asp:HyperLink ID="TaskBoardLink"
+                    runat="server"
+                    NavigateUrl="~/Project/TaskBoard.aspx"
+                    Visible="false">
+                    Task Board
+                </asp:HyperLink>
+            </div>
+
+
+            <asp:LinkButton ID="LeaveLink"
+                runat="server"
+                OnClick="LeaveLink_Click">
+                Leave
+            </asp:LinkButton>
+
+            <div>
+                <asp:HyperLink ID="LeavesLink"
+                    runat="server"
+                    NavigateUrl="~/Leave/Leaves.aspx"
+                    Visible="false">
+                    Leaves
+                </asp:HyperLink>
+            </div>
+
+
+            <asp:LinkButton ID="TicketsLink"
+                runat="server"
+                OnClick="TicketsLink_Click">
+                Tickets
+            </asp:LinkButton>
+
+            <div>
+                <asp:HyperLink ID="TicketsDetailsLink"
+                    runat="server"
+                    NavigateUrl="~/Ticket/Tickets.aspx"
+                    Visible="false">
+                    Tickets
+                </asp:HyperLink>
+
+                <asp:HyperLink ID="TicketDetailsLink"
+                    runat="server"
+                    NavigateUrl="~/Ticket/TicketDetails.aspx"
+                    Visible="false">
+                    Ticket Details
+                </asp:HyperLink>
+            </div>
+
+        </div>
+
+
+        <!-- Body -->
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1"
+                runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+
+    </form>
+</body>
+</html>
